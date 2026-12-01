@@ -1,0 +1,8 @@
+# Grass Cut Bot (Godot 4.7) — Regras Universais 🌿🤖
+
+- **Alvo & Render:** Godot 4.7 (`GL Compatibility`), Mobile Portrait `720x1280` (`canvas_items` + `keep_width`), 60 FPS estáveis.
+- **Qualidade GDScript:** Zero Warnings estrito no console da Godot (evite divisões inteiras diretas, nomes reservados e sombreamento). Tipagem estática obrigatória (`var x: int`, `func foo() -> void:`), acesso seguro a dicionários e acesso defensivo a Autoloads (`get_node_or_null("/root/<Autoload>")` com checagem de método) em entidades e scripts CLI (`--script`).
+- **PowerShell, UTF-8 & Git (OneDrive):** Use `;` no PowerShell, `-Encoding UTF8` (sem BOM), `@' ... '@` em referências `$Node` e `BypassSandbox: true` em comandos Git que escrevem em `.git/index.lock` (`git add`, `git commit`, `git push`).
+- **Proteção de Fases (`data/levels/level_*.json`):** Pergunte e obtenha confirmação expressa do usuário (informando quais fases e o impacto) antes de executar qualquer rotina/gerador procedural que crie ou sobrescreva arquivos de fases.
+- **Economia de Contexto:** Antes de abrir arquivos `.gd` inteiros, consulte [`docs/05_arquitetura_e_desenvolvimento/MAPA_DE_SIMBOLOS.md`](docs/05_arquitetura_e_desenvolvimento/MAPA_DE_SIMBOLOS.md) ou execute `python tools/build_gd_graph.py --query <termo>` e leia apenas o intervalo exato (`StartLine`/`EndLine`). Delegue investigações amplas (3+ arquivos) ao subagente `research`.
+- **Documentação & Entrega:** Hub técnico mestre em [`docs/PROJETO_GRASS_CUT_BOT.md`](docs/PROJETO_GRASS_CUT_BOT.md). Ao finalizar melhorias ou refatorações, execute a skill `atualizar-documentacao` (changelog perpétuo em `docs/historico_melhorias/`, SemVer e `git push origin main`).

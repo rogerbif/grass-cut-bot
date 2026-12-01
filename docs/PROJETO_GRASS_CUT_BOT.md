@@ -70,6 +70,8 @@ A documentação técnica, artística e de engenharia de **Grass Cut Bot** está
 ### ⚙️ Pilar 5: Engenharia de Software, Performance e Desenvolvimento
 13. **[Arquitetura do Projeto Godot 4](./05_arquitetura_e_desenvolvimento/ARQUITETURA_DO_PROJETO.md)**  
     Organização modular de diretórios por domínio, convenção das camadas físicas (Layers 1 a 4) e Autoloads globais (`SaveManager`, `AudioManager`, `GameManager`, `UpgradeManager`).
+14. **[Mapa de Símbolos GDScript & Cenas](./05_arquitetura_e_desenvolvimento/MAPA_DE_SIMBOLOS.md)**  
+    Índice estrutural gerado por `tools/build_gd_graph.py` com classes, signals, funções (intervalos de linhas) e vínculos de cenas para consulta rápida e economia de contexto.
 14. **[Padrão de Scripts e Boas Práticas GDScript 4](./05_arquitetura_e_desenvolvimento/PADRAO_DE_SCRIPTS.md)**  
     Regras estritas de Zero Warnings, tipagem estática obrigatória, desacoplamento por sinais e prevenção de erros comuns de runtime.
 15. **[Plano Mestre de Otimização e Performance](./05_arquitetura_e_desenvolvimento/PLANO_MESTRE_DE_PERFORMANCE.md)**  

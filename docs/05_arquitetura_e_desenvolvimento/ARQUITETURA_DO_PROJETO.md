@@ -10,8 +10,12 @@ O projeto adota uma estrutura desacoplada por tipo e domínio:
 
 ```
 grass-cut-bot/
-├── .agent/                    # Configurações e skills do agente de desenvolvimento
-│   └── skills/atualizar-documentacao/
+├── .agents/                   # Skills modulares (Progressive Disclosure: SKILL.md + references/)
+│   └── skills/
+│       ├── atualizar-documentacao/
+│       ├── gameplay-e-arquitetura/
+│       ├── pipeline-3d-blender/
+│       └── publicar-versao/
 ├── assets/                    # Modelos 3D, texturas, áudios e identidade visual
 │   ├── audio/                 # Trilhas musicais (music/) e efeitos sonoros (sfx/)
 │   ├── brand/                 # Ícones comerciais e adaptive icons (1024, 512, 432, 192px)
@@ -73,7 +77,7 @@ grass-cut-bot/
 │   └── ui/                    # Controladores de HUD, modais e joystick flutuante
 ├── tools/                     # Ferramentas Python offline (Blender, malhas e build_gd_graph.py)
 ├── README.md                  # Vitrine oficial do repositório no GitHub
-├── GEMINI.md                  # Central de Guardrails Invariantes e Roteador Mestre
+├── AGENTS.md                  # Regras universais enxutas do projeto (Camada 1)
 ├── GDD.md                     # Ponteiro de referência rápida para o GDD canônico
 ├── default_bus_layout.tres    # Configuração dos 3 barramentos de áudio da Godot
 ├── export_presets.cfg         # Configuração de exportação Android APK/AAB e Web (HTML5/Wasm)
